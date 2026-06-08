@@ -121,6 +121,6 @@ HTML5 (`required`, `type="email"`, `pattern`) is quick and automatic but limited
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Author - Rethika
 
 Built for ElevateLabs Web Development Internship — Task 6
